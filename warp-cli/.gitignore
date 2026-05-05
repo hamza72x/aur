@@ -1,0 +1,18 @@
+# Build artifacts
+pkg/
+src/
+
+# Downloaded sources
+*.deb
+*.tar.gz
+*.tar.xz
+*.tar.zst
+*.tar.bz2
+
+# Built packages
+*.pkg.tar.zst
+*.pkg.tar.xz
+*.pkg.tar.gz
+
+# Log files
+*.log
